@@ -28,8 +28,10 @@ export function AboutHero() {
             Immersive Media.
           </p>
           <p className="leading-relaxed text-[var(--color-muted)]">
-            These days I build personal software projects inspired by things I wish existed,
-            mostly mobile apps and small tools that scratch my own curiosity. I&apos;m drawn to
+            Right now I work as a Software Engineering AI Trainer at DataAnnotation, where I
+            evaluate AI coding agents and design the tasks that test them. On my own time I build
+            software inspired by things I wish existed, from a multiplayer trivia game to iOS apps
+            and a personal AI agent. I&apos;m drawn to
             work that blends creativity and structure, and I care about the craft behind whatever
             I&apos;m building.
           </p>

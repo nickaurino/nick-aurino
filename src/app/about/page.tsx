@@ -8,7 +8,7 @@ import { BeyondCode } from "@/components/about/BeyondCode"
 import Terminal from "@/components/about/Terminal"
 
 export const metadata = {
-  title: "About | Nick Aurino",
+  title: "About",
   description:
     "Computer science graduate from Loyola Marymount University, building personal software projects inspired by things I wish existed.",
 }
@@ -87,7 +87,7 @@ export default function AboutPage() {
           <h2 className="mb-5 text-2xl font-bold text-[var(--color-text)]">Download my resume</h2>
           <a
             href="/resume.pdf"
-            download
+            download="Nick_Aurino_Resume.pdf"
             className="inline-flex items-center gap-2 rounded-lg px-6 py-3 text-sm font-medium transition-opacity hover:opacity-80"
             style={{ backgroundColor: "var(--color-accent)", color: "var(--color-background)" }}
           >

@@ -4,7 +4,7 @@ import { PROJECTS } from "@/lib/projects"
 import { SITE } from "@/lib/constants"
 
 export const metadata = {
-  title: "Resume | Nick Aurino",
+  title: "Resume",
   description: "Resume of Nick Aurino, computer science graduate from Loyola Marymount University.",
 }
 
@@ -73,7 +73,7 @@ export default function ResumePage() {
         </div>
         <a
           href="/resume.pdf"
-          download
+          download="Nick_Aurino_Resume.pdf"
           className="print:hidden inline-flex shrink-0 items-center gap-2 rounded-lg px-5 py-2.5 text-sm font-medium transition-opacity hover:opacity-80"
           style={{ backgroundColor: "var(--color-accent)", color: "var(--color-background)" }}
         >
@@ -93,7 +93,7 @@ export default function ResumePage() {
                   Loyola Marymount University
                 </h3>
                 <p className="mt-0.5 text-sm text-[var(--color-muted)]">
-                  B.S. Computer Science · GPA: 3.73 / 4.00
+                  B.S. Computer Science · GPA: 3.74 / 4.00
                 </p>
                 <p className="mt-1 text-sm text-[var(--color-muted)]">
                   Minors: Statistics & Data Science · Interactive, Gaming & Immersive Media

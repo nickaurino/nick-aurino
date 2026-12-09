@@ -17,7 +17,7 @@ export default function ConsoleMessage() {
 
     console.log("%c" + ascii, accent)
     console.log(
-      "%cHey, you found the console. 👋\n\n%cI'm Nick — CS grad from LMU, building things I wish existed.\nOpen to SWE roles.\n\n%c→ nickaurino@gmail.com\n→ github.com/nickaurino\n→ linkedin.com/in/nick-aurino",
+      "%cHey, you found the console. 👋\n\n%cI'm Nick, a CS grad from LMU building things I wish existed.\nOpen to SWE and ML engineering roles.\n\n%c→ nickaurino@gmail.com\n→ github.com/nickaurino\n→ linkedin.com/in/nick-aurino",
       accent,
       muted,
       accent

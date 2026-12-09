@@ -13,12 +13,35 @@ export type Project = {
 }
 
 export const PROJECTS: Project[] = [
-  // Current work — featured first
+  // Featured: the highlight reel, strongest first
+  {
+    title: "S'more or Less",
+    tagline: "A real-time multiplayer trivia game where up to 8 players join a live table by link and play on their own phones.",
+    description:
+      "S'more or Less is a real-time multiplayer trivia game where up to 8 players join a live table by link and play on their own phones. I moved all game state into Cloudflare Durable Objects so no player can cheat from the browser, and proved it in a 910-game test with simulated players: 0 of 941,898 messages leaked an answer, and every game survived 1,820 dropped connections. The game runs on a pure TypeScript engine shared by online and offline play and gated by 319 automated tests. AI agents write and review changes, and nothing merges without my approval.",
+    tags: ["React", "TypeScript", "Cloudflare Workers", "Durable Objects", "Vitest"],
+    badge: "Live at smoreorless.io",
+    link: { label: "Play it", href: "https://smoreorless.io" },
+    year: "2026",
+    featured: true,
+    status: "active",
+  },
+  {
+    title: "Jarvis",
+    tagline: "A personal AI agent on a dedicated Mac Mini that I message over Telegram.",
+    description:
+      "Jarvis is a personal AI agent that runs on a dedicated Mac Mini. I message it over Telegram, and it runs Claude Code with a custom MCP server of 11 tools for calendar, email, and a personal knowledge base. I scoped each tool's access in its own code instead of trusting permission flags, behind a one-user allowlist, a private Tailscale network, and a non-admin account. It is covered by 125 automated tests.",
+    tags: ["Python", "Claude Code", "MCP", "Telegram", "Tailscale"],
+    badge: "Self-hosted",
+    year: "2026",
+    featured: true,
+    status: "active",
+  },
   {
     title: "Dabble",
     tagline: "A hobby discovery app that helps you explore new interests, spin for ideas, and track what you're trying.",
     description:
-      "Dabble is my main current project, a warm and personal app for people who want to explore new hobbies. It helps you discover interests, spin for fresh ideas when you're not sure what to try, and organize everything by status like \"Want to Try,\" \"Trying It,\" and \"Done It.\" I built it because endless scrolling has made it too easy to avoid ever being bored, and I think boredom actually matters. It's where curiosity starts and where real hobbies come from. Dabble is meant to nudge you off the feed and into trying something for yourself. Built with React Native and Expo, with an offline-first local data layer.",
+      "Dabble is a warm and personal app for people who want to explore new hobbies. It helps you discover interests, spin for fresh ideas when you're not sure what to try, and organize everything by status like \"Want to Try,\" \"Trying It,\" and \"Done It.\" I built it because endless scrolling has made it too easy to avoid ever being bored, and I think boredom actually matters. It's where curiosity starts and where real hobbies come from. Dabble is meant to nudge you off the feed and into trying something for yourself. Built with React Native and Expo, with an offline-first local data layer.",
     tags: ["React Native", "Expo", "TypeScript", "iOS", "AsyncStorage"],
     badge: "Live on the App Store",
     link: { label: "View on the App Store", href: "https://apps.apple.com/us/app/dabble-hobby-finder/id6777279546" },
@@ -40,9 +63,9 @@ export const PROJECTS: Project[] = [
   },
   {
     title: "M4Health",
-    tagline: "The first large-scale benchmark for AI-generated health misinformation in short-form video.",
+    tagline: "A large-scale benchmark for AI-generated health misinformation in short-form video.",
     description:
-      "Co-authored and built the data pipeline for M4Health, a benchmark of 660K+ videos spanning TikTok, YouTube Shorts, and Reddit across nutrition, fitness, mental health, and wellness. It's designed to stress-test large vision-language models on credibility assessment, AI-generation detection, and theme classification. The paper was published in the MisD workshop at ICWSM 2026, and the project won the Hannon Library Grand Prize for Undergraduate Research at LMU.",
+      "M4Health is a research benchmark built from 660,000+ short-form health videos from TikTok, YouTube Shorts, and Reddit, designed to test vision-language models on credibility, AI-generation detection, and topic labeling. I built the TikTok side of the data pipeline in Python, collecting 500,000+ of those videos, and hand-labeled all 3,000 expert samples for credibility, AI-generation likelihood, and communication style, the answer key used to score the models. With a teammate, I also surveyed prior research and built a 130-keyword search that uncovered the gap the paper set out to fill. The paper was published in the MisD workshop at ICWSM 2026, and the project won the Hannon Library Grand Prize for Undergraduate Research at LMU.",
     tags: ["Python", "Data Pipelines", "Vision-Language Models", "Research", "NLP"],
     badge: "Published · MisD @ ICWSM 2026",
     link: { label: "Read the paper", href: "https://workshop-proceedings.icwsm.org/abstract.php?id=2026_43" },
@@ -54,13 +77,14 @@ export const PROJECTS: Project[] = [
     featured: true,
     status: "completed",
   },
-  // Sorted by year descending
+  // Earlier work, sorted by year descending
   {
     title: "CodeFades",
-    tagline: "A real-time 1v1 competitive coding platform where two players race to solve the same problem.",
+    tagline: "A real-time 1v1 coding duel where two players race to solve the same problem.",
     description:
-      "Led frontend and backend development on CodeFades, a competitive programming platform where players queue, get matched by Elo rating, and race to solve the same coding challenge in real time. Features a live in-browser code editor, Docker-sandboxed code execution, WebSocket-powered match sync, and a curriculum page. Built with Next.js, WebSockets, and Docker as a 3-person senior capstone.",
-    tags: ["Next.js", "WebSockets", "Docker", "Full-Stack", "Real-Time"],
+      "For my senior capstone, my team of three built CodeFades, a real-time 1v1 coding duel where two players race to solve the same problem while watching each other's progress live. I set up the Next.js and Supabase app and built the core duel loop: invite codes, the duel lifecycle, an in-browser editor, and a test-case judge. My first version polled the database and felt slow, so I moved it to Supabase Realtime, which taught me to think about race conditions, like making sure only the first correct submission could ever win.",
+    tags: ["Next.js", "Supabase", "Real-Time", "Full-Stack"],
+    link: { label: "Try the demo", href: "https://codefades.vercel.app" },
     badge: "Senior Capstone II",
     year: "2026",
     status: "completed",

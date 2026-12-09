@@ -14,7 +14,7 @@ export function Experience() {
           style={{ backgroundColor: "var(--color-border)" }}
         />
 
-        {EXPERIENCE.map(({ company, role, period, location, description }) => (
+        {EXPERIENCE.map(({ company, role, period, location, bullets }) => (
           <div key={company} className="relative pb-10 pl-12 last:pb-0">
             {/* Timeline dot */}
             <div
@@ -45,7 +45,11 @@ export function Experience() {
                   <p className="mt-1 font-mono text-xs text-[var(--color-muted)]">{period}</p>
                 </div>
               </div>
-              <p className="text-sm leading-relaxed text-[var(--color-muted)]">{description}</p>
+              <ul className="list-disc space-y-1.5 pl-4 text-sm leading-relaxed text-[var(--color-muted)]">
+                {bullets.map((bullet) => (
+                  <li key={bullet}>{bullet}</li>
+                ))}
+              </ul>
             </div>
           </div>
         ))}

@@ -18,8 +18,8 @@ const NEOFETCH = `
    /sssssssshNMMMyhhyyyyhmNMMMNhssssssss/    Uptime: ${Math.floor(Math.random() * 400 + 100)} days
   .ssssssssdMMMNhsssssssssshNMMMdssssssss.   Languages: Python Java JS TS C
   +sssshhhyNMMNyssssssssssssyNMMMysssssss+   Editor: VS Code (vim mode off)
-  ossyNMMMNyMMhsssssssssssssshmmmhssssss/    GPA: 3.73 / 4.0
-  ossyNMMMNyMMhsssssssssssssshmmmhssssss/    Building: Dabble · Cadence
+  ossyNMMMNyMMhsssssssssssssshmmmhssssss/    GPA: 3.74 / 4.0
+  ossyNMMMNyMMhsssssssssssssshmmmhssssss/    Building: S'more or Less · Jarvis
   +sssshhhyNMMNyssssssssssssyNMMMysssssss+   Status: open to roles
   .ssssssssdMMMNhsssssssssshNMMMdssssssss.
    /sssssssshNMMMyhhyyyyhmNMMMNhssssssss/
@@ -38,19 +38,19 @@ function runCommand(input: string): string[] {
     case "help":
       return [
         "available commands:",
-        "  whoami       — who is nick",
-        "  ls           — list site sections",
-        "  ls projects  — list projects",
-        "  skills       — print tech stack",
-        "  contact      — get in touch",
-        "  neofetch     — system info",
-        "  sudo         — try it",
-        "  clear        — clear terminal",
-        "  help         — show this list",
+        "  whoami       who is nick",
+        "  ls           list site sections",
+        "  ls projects  list projects",
+        "  skills       print tech stack",
+        "  contact      get in touch",
+        "  neofetch     system info",
+        "  sudo         try it",
+        "  clear        clear terminal",
+        "  help         show this list",
       ]
 
     case "whoami":
-      return ["nick aurino — cs grad, builder, hobbyist", "LMU '26 · building things i wish existed"]
+      return ["nick aurino: cs grad, builder, hobbyist", "LMU '26 · building things i wish existed"]
 
     case "ls":
       return ["about/    projects/    resume/    contact/"]
@@ -157,7 +157,7 @@ export default function Terminal() {
           <span className="h-3 w-3 rounded-full bg-yellow-500/80" />
           <span className="h-3 w-3 rounded-full bg-green-500/80" />
           <span className="ml-3 text-xs text-[var(--color-muted)] font-mono">
-            nick@nickaurino — bash
+            nick@nickaurino: bash
           </span>
         </div>
 

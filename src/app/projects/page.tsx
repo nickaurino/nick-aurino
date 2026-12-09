@@ -1,7 +1,7 @@
 import { ProjectsGrid } from "@/components/projects/ProjectsGrid"
 
 export const metadata = {
-  title: "Projects | Nick Aurino",
+  title: "Projects",
   description: "A selection of projects I've built and research I've contributed to.",
 }
 

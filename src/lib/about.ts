@@ -1,15 +1,31 @@
-export const EXPERIENCE = [
+export type ExperienceEntry = {
+  company: string
+  role: string
+  period: string
+  location: string
+  bullets: string[]
+}
+
+export const EXPERIENCE: ExperienceEntry[] = [
+  {
+    company: "DataAnnotation",
+    role: "Software Engineering AI Trainer (Contract)",
+    period: "Sep 2026 – Present",
+    location: "Remote",
+    bullets: [
+      "Evaluate 100+ AI coding agent outputs on real software tasks, diagnosing whether each failure comes from the model or from the task's design.",
+      "Design 10+ coding evaluation tasks with test suites and grading rubrics, tuning each against live model runs until it separates strong answers from weak ones.",
+      "Catch false \"all tests pass\" reports by rerunning agents' code in Python, pytest, and Docker.",
+    ],
+  },
   {
     company: "Google Code Next",
     role: "Machine Learning Instructional Intern",
     period: "Apr 2026 – May 2026",
     location: "Inglewood, CA",
-    description:
-      "Mentored 20+ student engineers in hands-on ML coding sessions covering JavaScript, Three.js, MediaPipe, and XR technologies, and built an interactive 3D feature to demonstrate core concepts for small-group instruction.",
     bullets: [
-      "Mentored 20+ student engineers in hands-on coding sessions, supporting debugging, environment setup, and problem-solving skills.",
-      "Guided students through hands-on projects using JavaScript, Three.js, MediaPipe, and XR technologies, providing real-time support on debugging and implementation concepts.",
-      "Built an interactive feature using real-time input and 3D rendering to demonstrate core concepts for small-group student instruction.",
+      "Mentored 23 high school students through 12 weeks of creative coding at Google's Code Next Lab, preparing lesson plans and coaching small groups through debugging.",
+      "Built all 6 sections of a spatial music video from students' gesture ideas in Three.js, controlled by hand tracking (MediaPipe), and showcased to 200+ community members.",
     ],
   },
   {
@@ -17,12 +33,10 @@ export const EXPERIENCE = [
     role: "Technical Intern",
     period: "May 2025 – Aug 2025",
     location: "Beverly Hills, CA",
-    description:
-      "Drove an 831% increase in email open rates through targeted Mailchimp campaign analysis, coordinated QA across 14+ live websites using Agile/Jira workflows, and collaborated with AI engineers to validate C# backend systems.",
     bullets: [
-      "Analyzed email campaign data in Mailchimp to surface targeting improvements, yielding an 831% increase in open rates and the initiative's first profitable result.",
-      "Coordinated cross-functional QA and content update workflows across 14+ live websites using Agile methodologies (Jira, Trello), improving task throughput and delivery consistency.",
-      "Collaborated with AIM Tech AI engineers to review and validate C# backend code, ensuring accurate data handling and maintainable architecture across live client platforms.",
+      "Rebuilt the company's underperforming refer-a-friend email campaign in Mailchimp, reaching 1,000+ customers and producing the initiative's first profitable result: 10 referrals in two weeks.",
+      "Audited all 14+ live client websites for errors and UI problems, and recommended fixes the team shipped, tracking the work in Jira and Trello.",
+      "Wrote a 200+ page guide to traffic-point rules for all 50 states, checked against official DMV sources.",
     ],
   },
   {
@@ -30,8 +44,6 @@ export const EXPERIENCE = [
     role: "Intern",
     period: "Jun 2024 – Aug 2024",
     location: "Los Angeles, CA",
-    description:
-      "Supported client outreach through pitch letters and media coordination, contributing to a 5% increase in successful client acquisition, and assisted with IT setup and troubleshooting to reduce onboarding friction.",
     bullets: [
       "Supported client outreach by drafting pitch materials and coordinating media logistics, contributing to a 5% increase in successful client acquisition.",
       "Configured and troubleshot employee workstations and internal IT systems, improving hardware reliability and reducing onboarding friction for incoming staff.",
@@ -42,23 +54,27 @@ export const EXPERIENCE = [
 export const STACK = [
   {
     category: "Languages",
-    skills: ["Python", "JavaScript / TypeScript", "Java", "C / C++", "HTML / CSS"],
+    skills: ["Python", "TypeScript", "JavaScript", "SQL", "Swift (basic)"],
   },
   {
-    category: "Frameworks & Libraries",
-    skills: ["React", "React Native", "Expo", "Node.js", "Three.js", "MediaPipe Hands"],
+    category: "AI & Data",
+    skills: ["LLM Evaluation", "AI Agents", "MCP", "Vision-Language Models", "Data Pipelines", "Pandas", "NumPy"],
+  },
+  {
+    category: "Frameworks",
+    skills: ["React", "React Native", "Expo", "Next.js", "Three.js", "MediaPipe"],
   },
   {
     category: "Tools & Platforms",
-    skills: ["Firebase", "Git / GitHub"],
+    skills: ["Git", "Docker", "pytest", "Vitest", "Cloudflare Workers", "Supabase", "Firebase", "Claude Code"],
   },
 ]
 
 export const STATS = [
-  { value: 660, suffix: "K+", label: "health videos collected" },
-  { value: 157, suffix: "K", label: "benchmark corpus" },
-  { value: 3, suffix: "K", label: "expert-annotated samples" },
-  { value: 8, suffix: "", label: "projects shipped" },
+  { value: 500, suffix: "K+", label: "health videos I collected" },
+  { value: 3, suffix: "K", label: "benchmark samples I hand-labeled" },
+  { value: 100, suffix: "+", label: "AI agent outputs evaluated" },
+  { value: 2, suffix: "", label: "apps live on the App Store" },
 ]
 
 export const CERTS = [
@@ -96,8 +112,12 @@ export const CERTS = [
 
 export const HONORS = [
   {
+    title: "Hannon Library Undergraduate Research Award (Grand Prize)",
+    description: "LMU's top undergraduate library research honor, awarded for M4Health.",
+  },
+  {
     title: "Dean's List",
-    description: "Earned academic distinction every semester at LMU (GPA: 3.73 / 4.00).",
+    description: "Earned academic distinction every semester at LMU (GPA: 3.74 / 4.00).",
   },
   {
     title: "LMU Undergraduate Research Stipend",

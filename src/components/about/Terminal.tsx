@@ -19,7 +19,7 @@ const NEOFETCH = `
   .ssssssssdMMMNhsssssssssshNMMMdssssssss.   Languages: Python Java JS TS C
   +sssshhhyNMMNyssssssssssssyNMMMysssssss+   Editor: VS Code (vim mode off)
   ossyNMMMNyMMhsssssssssssssshmmmhssssss/    GPA: 3.74 / 4.0
-  ossyNMMMNyMMhsssssssssssssshmmmhssssss/    Building: S'more or Less · Jarvis
+  ossyNMMMNyMMhsssssssssssssshmmmhssssss/    Building: S'more or Less · Jarvis Prime
   +sssshhhyNMMNyssssssssssssyNMMMysssssss+   Status: open to roles
   .ssssssssdMMMNhsssssssssshNMMMdssssssss.
    /sssssssshNMMMyhhyyyyhmNMMMNhssssssss/

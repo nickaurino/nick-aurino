@@ -27,11 +27,11 @@ export const PROJECTS: Project[] = [
     status: "active",
   },
   {
-    title: "Jarvis",
-    tagline: "A personal AI agent on a dedicated Mac Mini that I message over Telegram.",
+    title: "Jarvis Prime",
+    tagline: "An always-on AI assistant on a Mac Mini that I can talk to out loud.",
     description:
-      "Jarvis is a personal AI agent that runs on a dedicated Mac Mini. I message it over Telegram, and it runs Claude Code with a custom MCP server of 11 tools for calendar, email, and a personal knowledge base. I scoped each tool's access in its own code instead of trusting permission flags, behind a one-user allowlist, a private Tailscale network, and a non-admin account. It is covered by 125 automated tests.",
-    tags: ["Python", "Claude Code", "MCP", "Telegram", "Tailscale"],
+      "Jarvis Prime is an always-on AI assistant on a Mac Mini that runs Claude and Codex from one shared set of rules and memory, with a voice interface that handles speech on the device. I wrote a safety check that screens each shell command before it runs and blocks destructive ones, like deleting a project or leaking a key, instead of trusting the model to behave. It is tested on 60+ example commands.",
+    tags: ["Python", "Claude Code", "Codex", "On-Device Speech", "Tailscale"],
     badge: "Self-hosted",
     year: "2026",
     featured: true,

@@ -18,7 +18,7 @@ export const PROJECTS: Project[] = [
     title: "S'more or Less",
     tagline: "A real-time multiplayer trivia game where up to 8 players join a live table by link and play on their own phones.",
     description:
-      "S'more or Less is a real-time multiplayer trivia game where up to 8 players join a live table by link and play on their own phones. I moved all game state into Cloudflare Durable Objects so no player can cheat from the browser, and proved it in a 910-game test with simulated players: 0 of 941,898 messages leaked an answer, and every game survived 1,820 dropped connections. The game runs on a pure TypeScript engine shared by online and offline play and gated by 319 automated tests. AI agents write and review changes, and nothing merges without my approval.",
+      "S'more or Less is a real-time multiplayer trivia game where up to 8 players join a live table by link and play on their own phones. I moved all game state into Cloudflare Durable Objects so no player can cheat from the browser, and proved it in a 910-game test with simulated players: 0 of 941,898 messages leaked an answer, and every game survived 1,820 dropped connections. The game runs on a pure TypeScript engine shared by online and offline play and gated by 300+ automated tests. AI agents write and review changes, and nothing merges without my approval.",
     tags: ["React", "TypeScript", "Cloudflare Workers", "Durable Objects", "Vitest"],
     badge: "Live at smoreorless.io",
     link: { label: "Play it", href: "https://smoreorless.io" },

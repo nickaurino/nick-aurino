@@ -4,12 +4,16 @@ import { useEffect, useRef } from "react"
 import { createPortal } from "react-dom"
 import { ArrowUpRight, X } from "lucide-react"
 import type { Project } from "@/lib/projects"
+import type { LiveFact } from "@/lib/live"
+import { LiveFactLine } from "@/components/LiveFactLine"
 
 export function ProjectModal({
   project,
+  live,
   onClose,
 }: {
   project: Project | null
+  live?: LiveFact
   onClose: () => void
 }) {
   const closeRef = useRef<HTMLButtonElement>(null)
@@ -103,6 +107,8 @@ export function ProjectModal({
 
         {/* Full description */}
         <p className="mb-6 text-sm leading-relaxed text-[var(--color-muted)]">{description}</p>
+
+        <LiveFactLine live={live} className="mb-6" />
 
         {/* Tags */}
         <div className="mb-6 flex flex-wrap gap-2">

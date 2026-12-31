@@ -1,12 +1,16 @@
 import { ArrowUpRight } from "lucide-react"
 import { cn } from "@/lib/utils"
 import type { Project } from "@/lib/projects"
+import type { LiveFact } from "@/lib/live"
+import { LiveFactLine } from "@/components/LiveFactLine"
 
 export function ProjectCard({
   project,
+  live,
   onClick,
 }: {
   project: Project
+  live?: LiveFact
   onClick?: () => void
 }) {
   const { title, tagline, description, tags, badge, link, year, status } = project
@@ -69,6 +73,8 @@ export function ProjectCard({
       <p className="mb-5 text-sm text-[var(--color-muted)] leading-relaxed line-clamp-3 flex-1">
         {description}
       </p>
+
+      <LiveFactLine live={live} className="mb-4" />
 
       {/* Tags */}
       <div className="mb-5 flex flex-wrap gap-2">

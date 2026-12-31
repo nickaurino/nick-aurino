@@ -28,9 +28,9 @@ export const PROJECTS: Project[] = [
   },
   {
     title: "Jarvis Prime",
-    tagline: "An always-on AI assistant on a Mac Mini that I can talk to out loud.",
+    tagline: "An always-on AI assistant on a Mac Mini that works with four AI agents, and that I can talk to out loud.",
     description:
-      "Jarvis Prime is an always-on AI assistant on a Mac Mini that runs Claude and Codex from one shared set of rules and memory, with a voice interface that handles speech on the device. I wrote a safety check that screens each shell command before it runs and blocks destructive ones, like deleting a project or leaking a key, instead of trusting the model to behave. It is tested on 60+ example commands.",
+      "Jarvis Prime is an always-on AI assistant on a Mac Mini that works with four AI agents (Claude, Codex, Muse, and Antigravity), with a voice interface that handles speech on the device. I wrote one safety check that screens shell commands from all four before they run and blocks destructive ones, like deleting a project or leaking a key, instead of trusting the models to behave. It is tested on 60+ example commands.",
     tags: ["Python", "Claude Code", "Codex", "On-Device Speech", "Tailscale"],
     badge: "Self-hosted",
     year: "2026",

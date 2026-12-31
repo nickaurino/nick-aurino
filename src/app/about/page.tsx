@@ -5,6 +5,8 @@ import { TechStack } from "@/components/about/TechStack"
 import { Experience } from "@/components/about/Experience"
 import { Education } from "@/components/about/Education"
 import { BeyondCode } from "@/components/about/BeyondCode"
+import { LiveFactLine } from "@/components/LiveFactLine"
+import { getLiveFacts } from "@/lib/live"
 import Terminal from "@/components/about/Terminal"
 
 export const metadata = {
@@ -13,7 +15,9 @@ export const metadata = {
     "Computer science graduate from Loyola Marymount University, building personal software projects inspired by things I wish existed.",
 }
 
-export default function AboutPage() {
+export default async function AboutPage() {
+  const live = await getLiveFacts()
+
   return (
     <main className="mx-auto w-full max-w-5xl px-6 py-24">
       {/* Heading */}
@@ -49,6 +53,7 @@ export default function AboutPage() {
       {/* Stat Counters */}
       <div className="animate-fade-in-up animate-delay-2 mt-16">
         <Stats />
+        <LiveFactLine live={live["Interview practice"]} className="mt-4 text-center" />
       </div>
 
       {/* Tech Stack */}

@@ -3,6 +3,7 @@
 import { useState } from "react"
 import { ArrowUpRight } from "lucide-react"
 import { PROJECTS, type Project } from "@/lib/projects"
+import type { LiveFacts } from "@/lib/live"
 import { ProjectCard } from "./ProjectCard"
 import { ProjectModal } from "./ProjectModal"
 import { cn } from "@/lib/utils"
@@ -42,7 +43,7 @@ function EarlierWorkRow({ project, onClick }: { project: Project; onClick: () =>
   )
 }
 
-export function ProjectsGrid() {
+export function ProjectsGrid({ live }: { live: LiveFacts }) {
   const [selected, setSelected] = useState<Project | null>(null)
 
   return (
@@ -57,7 +58,7 @@ export function ProjectsGrid() {
               i === 0 && "md:col-span-2"
             )}
           >
-            <ProjectCard project={project} onClick={() => setSelected(project)} />
+            <ProjectCard project={project} live={live[project.title]} onClick={() => setSelected(project)} />
           </div>
         ))}
       </div>
@@ -74,7 +75,11 @@ export function ProjectsGrid() {
         </ul>
       </section>
 
-      <ProjectModal project={selected} onClose={() => setSelected(null)} />
+      <ProjectModal
+        project={selected}
+        live={selected ? live[selected.title] : undefined}
+        onClose={() => setSelected(null)}
+      />
     </>
   )
 }

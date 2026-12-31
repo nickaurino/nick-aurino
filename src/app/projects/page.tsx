@@ -1,11 +1,14 @@
 import { ProjectsGrid } from "@/components/projects/ProjectsGrid"
+import { getLiveFacts } from "@/lib/live"
 
 export const metadata = {
   title: "Projects",
   description: "A selection of projects I've built and research I've contributed to.",
 }
 
-export default function ProjectsPage() {
+export default async function ProjectsPage() {
+  const live = await getLiveFacts()
+
   return (
     <main className="mx-auto w-full max-w-5xl px-6 py-24">
       {/* Heading */}
@@ -25,7 +28,7 @@ export default function ProjectsPage() {
 
       {/* Grid */}
       <div className="animate-fade-in-up animate-delay-2">
-        <ProjectsGrid />
+        <ProjectsGrid live={live} />
       </div>
     </main>
   )

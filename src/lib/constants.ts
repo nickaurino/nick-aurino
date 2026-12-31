@@ -3,7 +3,7 @@ export const SITE = {
   title: "Nick Aurino | Software Engineer",
   description:
     "I'm a computer science graduate from Loyola Marymount University looking for new-grad software and ML engineering roles. Right now I evaluate AI coding agents at DataAnnotation and build software inspired by things I wish existed.",
-  url: process.env.NEXT_PUBLIC_SITE_URL ?? "https://nick-aurino.vercel.app",
+  url: process.env.NEXT_PUBLIC_SITE_URL ?? "https://nickaurino.com",
   github: "https://github.com/nickaurino",
   linkedin: "https://linkedin.com/in/nick-aurino",
   email: "nickaurino@gmail.com",

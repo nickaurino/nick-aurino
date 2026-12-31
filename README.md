@@ -2,7 +2,7 @@
 
 My personal portfolio site, where I showcase my projects, background, and the things I build. I'm a CS graduate who makes software inspired by things I wish existed, from iOS apps (Dabble, Cadence) to published research (M4Health).
 
-🌐 **Live:** [nickaurino.com](https://nickaurino.com)
+**Live:** [nickaurino.com](https://nickaurino.com)
 
 ## Built with
 
